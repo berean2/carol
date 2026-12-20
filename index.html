@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>성탄전야 거리찬양 가사</title>
+<meta name="claude:search" content="성탄전야 거리찬양에서 부를 캐럴과 찬송가 가사를 휴대폰으로 보는 페이지. 곡 이름 버튼을 누르면 그 곡의 가사가 절별로 펼쳐진다. 밤에 보기 좋게 어두운 초록 배경에 크고 밝은 글씨를 쓰고, 글씨 크기를 키우거나 줄일 수 있다. 찬양 가사집, 캐럴 가사 모음.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<style id="css">
+:root{color-scheme:dark;--bg:#0c241d;--card:#133329;--open:#184236;--ink:#fff7e6;--dim:#c9d6cc;--gold:#ffd36b;--red:#ff6b5a;--fs:26px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;padding-bottom:80px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{padding:28px 18px 18px;max-width:760px;margin:0 auto;display:flex;gap:16px;align-items:center}
+header svg{flex:none;width:54px;height:54px}
+h1{font:44px/1.05 Jua,Pretendard,sans-serif;margin:0;color:var(--ink)}
+.sub{margin:6px 0 0;color:var(--dim);font-size:17px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid #24493d}
+.bar div{max-width:760px;margin:0 auto;padding:8px 18px;display:flex;align-items:center;gap:10px;justify-content:flex-end;color:var(--dim);font-size:16px}
+.bar button{min-width:56px;height:44px;border:0;border-radius:22px;background:var(--card);font:22px Jua,sans-serif}
+main{max-width:760px;margin:0 auto;padding:14px 14px 0;display:grid;gap:12px}
+.song{background:var(--card);border-radius:20px;overflow:hidden}
+.song.on{background:var(--open);box-shadow:0 0 0 2px var(--gold)}
+.song>button{display:flex;width:100%;align-items:center;gap:14px;padding:18px;border:0;background:none;text-align:left}
+.num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#0c241d;display:grid;place-items:center;font:22px Jua,sans-serif}
+.spare .num{background:#2c5a4b;color:var(--ink)}
+.tt{flex:1}
+.tt b{display:block;font:28px/1.2 Jua,Pretendard,sans-serif;font-weight:400}
+.tt small{display:block;color:var(--dim);font-size:16px;margin-top:3px}
+.arr{flex:none;font-size:22px;color:var(--gold);transition:transform .2s}
+.on .arr{transform:rotate(90deg)}
+.ly{display:none;padding:4px 22px 26px;font-size:var(--fs);line-height:1.7;font-weight:600}
+.on .ly{display:block}
+.ly h3{margin:22px 0 6px;font:18px Jua,sans-serif;font-weight:400;color:var(--gold);letter-spacing:.02em}
+.ly h3:first-child{margin-top:6px}
+.ly p{margin:0;white-space:pre-line}
+.note{color:var(--red);font-size:17px;font-weight:600;margin:4px 0 0}
+.empty{color:var(--dim);font-size:18px;font-weight:400}
+.sec{max-width:760px;margin:18px auto 0;padding:0 18px;color:var(--dim);font:20px Jua,sans-serif}
+footer{max-width:760px;margin:40px auto 0;padding:0 18px;text-align:center}
+footer button{background:none;border:1px solid #2c5a4b;border-radius:22px;min-height:44px;padding:0 18px;color:var(--dim);font-size:15px}
+#ed{max-width:760px;margin:0 auto;padding:18px 14px}
+#ed h2{font:30px Jua,sans-serif;font-weight:400;margin:0 0 6px}
+#ed .help{color:var(--dim);margin:0 0 16px}
+#ed fieldset{border:0;background:var(--card);border-radius:18px;padding:16px;margin:0 0 14px}
+#ed legend{font:22px Jua,sans-serif;padding:0;float:left;width:100%;margin-bottom:10px}
+#ed label{display:block;color:var(--gold);font-size:15px;margin:10px 0 4px;clear:both}
+#ed textarea{width:100%;min-height:130px;border-radius:12px;border:1px solid #2c5a4b;background:#0a1d17;color:var(--ink);font:16px/1.6 Pretendard,sans-serif;padding:10px}
+.acts{position:sticky;bottom:0;background:var(--bg);padding:12px 0;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.acts button{min-height:48px;border-radius:24px;border:0;padding:0 22px;font:20px Jua,sans-serif}
+.save{background:var(--gold);color:#0c241d}
+.cancel{background:var(--card)}
+#msg{flex-basis:100%;color:var(--gold);margin:0;font-size:16px}
+</style>
+</head>
+<body>
+<div id="top">
+<header>
+<svg viewBox="0 0 54 54" aria-hidden="true"><rect x="21" y="24" width="12" height="26" rx="3" fill="#fff7e6"></rect><path d="M27 6c5 7 7 10 7 13a7 7 0 0 1-14 0c0-3 2-6 7-13z" fill="#ffd36b"></path><path d="M27 13c2 3 3 5 3 6.5a3 3 0 0 1-6 0c0-1.5 1-3.5 3-6.5z" fill="#ff6b5a"></path></svg>
+<div><h1>성탄전야 거리찬양</h1><p class="sub">곡 이름을 누르면 가사가 펼쳐져요</p></div>
+</header>
+<div class="bar"><div><span>글씨 크기</span><button id="minus" aria-label="글씨 작게">가−</button><button id="plus" aria-label="글씨 크게">가+</button></div></div>
+</div>
+<main id="list"></main>
+<div id="ed" hidden></div>
+<footer><button id="edit">가사 입력 (관리자)</button></footer>
+<script type="application/json" id="data">{"songs":[{"id":"s1","t":"기쁘다 구주 오셨네","no":"115장","v":["1","2","4"],"lyr":{"1":"기쁘다 구주 오셨네 만 백성 맞으라.\n온 교회여 다 일어나 다 찬양하여라 다 찬양하여라\n다 찬양 찬양하여라","2":"구세주 탄생 했으니 다 화답하여라\n이 세상에 만물들아 다 화답하여라 다 화답하여라\n다 찬양 찬양하여라.","4":"은혜와 진리 되신 주 다 주관하시니\n만국 백성 구주앞에 다 경배하여라 다 경배하여라\n다 경배 경배하여라"}},{"id":"s2","t":"참 반가운 신도여","no":"122장","v":["1","2"],"lyr":{"1":"참 반가운 성도여\n다 이리와서 베들레헴 성 안에 가봅시다\n저 구유에 누이신 아기를 보고\n엎드려 절하세 엎드려 절하세\n엎드려 절하세 구주 나셨네","2":"저 천사여 찬송을 높이 불러서\n이 광활한 천지에 울리어라\n주 하나님 앞에 늘 영광을 돌려\n엎드려 절하세 엎드려 절하세\n엎드려 절하세 구주 나셨네"}},{"id":"s3","t":"저 들 밖에 한밤중에","no":"123장","v":["1","2"],"lyr":{"1":"저 들 밖에 한밤중에 양틈에 자던 목자들\n한천사가 전하여 준 주나신 소식 들었네\n노엘 노엘 노엘 노엘\n이스라엘 왕이 나셨네","2":"저 동방에 별 하나가 이상한 빛을 발하여\n이땅위에 큰 영광이 나타날 징조 보이네\n노엘 노엘 노엘 노엘\n이스라엘 왕이 나셨네"}},{"id":"s4","t":"천사 찬송하기를","no":"126장","v":["1","3"],"lyr":{"1":"천사 찬송하기를 거룩하신 구주께\n영광 돌려보내세 구주 오늘 나셨네\n크고 작은 나라들 기뻐 화답하여라\n영광 받을 왕의 왕 베들레헴에 나신 주\n영광 받을 왕의 왕 베들레헴에 나신 주","3":"의로우신 예수는 평화의 왕이시고\n세상 빛이 되시며 우리 생명 되시네\n죄인들을 불러서 거듭나게 하시고\n영생하게 하시니 왕께 찬양하여라\n영생하게 하시니 왕께 찬양하여라"}},{"id":"s5","t":"고요한 밤 거룩한 밤","no":"109장","v":["1","2","3"],"note":"3절은 반주 없이","lyr":{"1":"고요한 밤 거룩한 밤 어둠에 묻힌 밤\n주의 부모 앉아서 감사기도 드릴때\n아기 잘도 잔다 아기 잘도 잔다.","2":"고요한밤 거룩한밤 영광이 둘린밤\n천군천사 나타나 기뻐노래 불렀네\n왕이 나셨도다 왕이 나셨도다","3":"고요한밤 거룩한밤 주예수 나신 밤\n그의 얼굴광채가 세상빛이 되셨네\n왕이 나셨도다 왕이 나셨도다"}},{"id":"s6","t":"We Wish You a Merry Christmas","no":"","v":["1","2"],"note":"2번 반복","lyr":{"1":"We wish you a merry Christmas,\nWe wish you a merry Christmas,\nWe wish you a merry Christmas\nAnd a happy New Year!","2":"Good tidings we bring\nTo you and your kin;\nWe wish you a merry Christmas\nAnd a happy New Year!"}},{"id":"s7","t":"그 맑고 환한 밤중에","no":"112장","v":["1","2"],"spare":true,"lyr":{"1":"그 맑고 환한 밤중에 뭇 천사 내려와\n그 손에 비파 들고서 다 찬송하기를\n평강의 왕이 오시니 다 평안하여라\n그 소란하던 세상이 다 고요하도다","2":"뭇 천사 날개 펴고서 이 땅에 내려와\n그 때에 부른 노래가 또 다시 들리니\n이 슬픔 많은 세상에 큰 위로 넘치고\n온 세상 기뻐 뛰놀며 다 찬송하도다"}},{"id":"s8","t":"오 베들레헴 작은 골","no":"120장","v":["1","2","3","4"],"spare":true,"lyr":{"1":"오 베들레헴 작은 골 너 잠들었느냐\n별들만 높이 빛나고 잠잠히 있으니\n저 놀라운 빛 지금 캄캄한 이 밤에\n온 하늘 두루 비춘줄 너 어찌 모르나","2":"온 세상 모든 사람들 잠자는 동안에\n평화의 왕이 세상에 탄생하셨도다\n저 새벽 별이 홀로 그 일을 아는 듯\n밤새껏 귀한 그 일을 말 없이 지켰네","3":"오 놀라우신 하나님 큰 선물 주시니\n주 믿는 사람 마음에 큰 은혜 받도다\n이 죄악 세상 사람 주 오심 모르나\n주 영접하는 사람들 그 맘에 오시네","4":"오 베들레헴 예수님 내 맘에 오셔서\n내 죄를 모두 사하고 늘 함께하소서\n저 천사들의 소식 나 기뻐 들으니\n오 임마누엘 예수님 내 맘에 오소서"}}]}</script>
+<script id="app">
+{
+const $=i=>document.getElementById(i);
+const TOP=$('top').outerHTML;
+let data=JSON.parse($('data').textContent);
+let openId=null,editing=false,draft=null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clean=s=>String(s||'').replace(/\r/g,'').split('\n').map(l=>l.trim().replace(/\.+$/,'').trim()).filter(Boolean).join('\n');
+
+let fs=26;
+try{fs=+localStorage.getItem('fs')||26}catch(e){}
+const setFs=n=>{fs=Math.max(20,Math.min(44,n));document.documentElement.style.setProperty('--fs',fs+'px');try{localStorage.setItem('fs',fs)}catch(e){}};
+setFs(fs);
+$('minus').onclick=()=>setFs(fs-3);
+$('plus').onclick=()=>setFs(fs+3);
+
+function card(s,i){
+  const metaTxt=(s.no?s.no+' · ':'')+s.v.join(', ')+'절'+(s.note?' · '+s.note:'');
+  const any=s.v.some(v=>clean(s.lyr[v]));
+  const body=any?s.v.map(v=>clean(s.lyr[v])?`<h3>${esc(v)}절${s.id==='s5'&&v==='3'?' · 반주 없이':''}</h3><p>${esc(clean(s.lyr[v]))}</p>`:'').join(''):'<p class="empty">가사가 아직 입력되지 않았어요.</p>';
+  return `<section class="song${s.spare?' spare':''}${openId===s.id?' on':''}" id="${s.id}"><button aria-expanded="${openId===s.id}" data-id="${s.id}"><span class="num">${s.spare?'예비':i}</span><span class="tt"><b>${esc(s.t)}</b><small>${esc(metaTxt)}</small></span><span class="arr">▶</span></button><div class="ly">${body}</div></section>`;
+}
+function render(){
+  const main=data.songs.filter(s=>!s.spare),spare=data.songs.filter(s=>s.spare);
+  $('list').innerHTML=main.map((s,i)=>card(s,i+1)).join('')+(spare.length?'<p class="sec">예비곡</p>'+spare.map(s=>card(s)).join(''):'');
+}
+$('list').addEventListener('click',e=>{
+  const b=e.target.closest('button[data-id]');if(!b)return;
+  const id=b.dataset.id;openId=openId===id?null:id;render();
+  if(openId)$(openId).scrollIntoView({block:'start',behavior:'smooth'});
+});
+
+function editor(){
+  const d=draft;
+  $('ed').innerHTML=`<h2>가사 입력</h2><p class="help">곡마다 절별 칸에 가사를 붙여 넣고 아래 「저장하기」를 누르세요. 빈 줄은 자동으로 정리돼요. 저장하면 링크를 받은 모든 분에게 바로 보입니다.</p>`+
+  data.songs.map(s=>`<fieldset><legend>${esc(s.t)}${s.no?' ('+esc(s.no)+')':''}</legend>${s.v.map(v=>`<label for="t-${s.id}-${v}">${esc(v)}절</label><textarea id="t-${s.id}-${v}" data-s="${s.id}" data-v="${v}">${esc(d[s.id][v]||'')}</textarea>`).join('')}</fieldset>`).join('')+
+  `<div class="acts"><button class="save" id="save">저장하기</button><button class="cancel" id="copy">HTML 복사</button><button class="cancel" id="cancel">닫기</button><p id="msg" role="status"></p></div>`;
+  $('ed').oninput=e=>{const t=e.target;if(t.dataset.s)draft[t.dataset.s][t.dataset.v]=t.value};
+  $('cancel').onclick=()=>show(false);
+  $('save').onclick=save;
+  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(build(data));$('msg').textContent='저장된 가사가 담긴 페이지 HTML을 복사했어요. 메모장에 붙여 넣고 index.html로 저장하세요. (방금 고친 내용은 먼저 저장한 뒤 복사하세요)'}catch(e){$('msg').textContent='복사하지 못했어요. 다시 눌러 주세요.'}};
+}
+function show(on){
+  editing=on;
+  if(on&&!draft){draft={};data.songs.forEach(s=>draft[s.id]={...s.lyr})}
+  if(!on)draft=null;
+  $('ed').hidden=!on;$('list').hidden=on;$('edit').hidden=on||!window.claude;
+  if(on){editor();scrollTo(0,0)}
+}
+$('edit').onclick=()=>show(true);
+if(!window.claude)$('edit').hidden=true;
+
+function build(d){
+  const json=JSON.stringify(d).replace(/</g,'\\u003c');
+  const head=document.head.querySelectorAll('meta[charset],meta[name=viewport],title,meta[name="claude:search"],link[rel=stylesheet]');
+  return '<!DOCTYPE html>\n<html lang="ko">\n<head>\n'+[...head].map(n=>n.outerHTML).join('\n')+'\n<style id="css">'+$('css').textContent+'</style>\n</head>\n<body>\n'+TOP+'\n<main id="list"></main>\n<div id="ed" hidden></div>\n<footer><button id="edit">가사 입력 (관리자)</button></footer>\n<script type="application/json" id="data">'+json+'<\/script>\n<script id="app">'+$('app').textContent+'<\/script>\n</body>\n</html>';
+}
+async function save(){
+  const msg=$('msg'),btn=$('save');
+  const next=JSON.parse(JSON.stringify(data));
+  next.songs.forEach(s=>{const o={};s.v.forEach(v=>{const c=clean(draft[s.id][v]);if(c)o[v]=c});s.lyr=o});
+  btn.disabled=true;msg.textContent='저장하는 중…';
+  try{
+    const a=await window.claude?.use?.('artifact');
+    if(!a){msg.textContent='여기서는 저장할 수 없어요. claude.ai에서 페이지 주인 계정으로 열어 주세요.';btn.disabled=false;return}
+    await a.publish(build(next));
+    msg.textContent='저장했어요. 잠시 뒤 페이지가 새로 열립니다.';
+  }catch(err){
+    const c=String(err&&(err.code||err.message)||err);
+    msg.textContent=/not_writer|not_granted/.test(c)?'저장 권한이 없어요. 페이지를 만든 분만 저장할 수 있어요.':/conflict/.test(c)?'다른 곳에서 먼저 저장됐어요. 다시 열어서 입력해 주세요.':'저장하지 못했어요. 다시 눌러 주세요.';
+    btn.disabled=false;
+  }
+}
+
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({openId,editing,draft}));
+const start=st=>{openId=st?.openId||null;render();if(st?.editing){draft=st.draft||null;show(true)}};
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script>
+</body>
+</html>
