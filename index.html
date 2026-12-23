@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>성탄전야 거리찬양 가사</title>
-  <link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0c241d"><link rel="apple-touch-icon" href="icon-192.png"><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
 <meta name="claude:search" content="성탄전야 거리찬양에서 부를 캐럴과 찬송가 가사를 휴대폰으로 보는 페이지. 곡 이름 버튼을 누르면 그 곡의 가사가 절별로 펼쳐진다. 밤에 보기 좋게 어두운 초록 배경에 크고 밝은 글씨를 쓰고, 글씨 크기를 키우거나 줄일 수 있다. 찬양 가사집, 캐럴 가사 모음.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&amp;display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0c241d">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style id="css">
 :root{color-scheme:dark;--bg:#0c241d;--card:#133329;--open:#184236;--ink:#fff7e6;--dim:#c9d6cc;--gold:#ffd36b;--red:#ff6b5a;--fs:26px}
 *{box-sizing:border-box;min-width:0}
@@ -17,7 +19,8 @@ button:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outlin
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 header{padding:28px 18px 18px;max-width:760px;margin:0 auto;display:flex;gap:16px;align-items:center}
 header svg{flex:none;width:54px;height:54px}
-h1{font:clamp(24px,8vw,44px)/1.05 Jua,Pretendard,sans-serif;margin:0;color:var(--ink);white-space:nowrap}
+h1{font:clamp(24px,8vw,44px)/1.1 Jua,Pretendard,sans-serif;margin:0;color:var(--ink);white-space:nowrap}
+@media(max-width:420px){header{padding:22px 14px 14px;gap:10px}header svg{width:40px;height:40px}}
 .sub{margin:6px 0 0;color:var(--dim);font-size:17px}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid #24493d}
 .bar div{max-width:760px;margin:0 auto;padding:8px 18px;display:flex;align-items:center;gap:10px;justify-content:flex-end;color:var(--dim);font-size:16px}
@@ -68,10 +71,11 @@ footer button{background:none;border:1px solid #2c5a4b;border-radius:22px;min-he
 <main id="list"></main>
 <div id="ed" hidden></div>
 <footer><button id="edit">가사 입력 (관리자)</button></footer>
-<script type="application/json" id="data">{"songs":[{"id":"s1","t":"기쁘다 구주 오셨네","no":"115장","v":["1","2","4"],"lyr":{"1":"기쁘다 구주 오셨네 만 백성 맞으라.\n온 교회여 다 일어나 다 찬양하여라 다 찬양하여라\n다 찬양 찬양하여라","2":"구세주 탄생 했으니 다 화답하여라\n이 세상에 만물들아 다 화답하여라 다 화답하여라\n다 찬양 찬양하여라.","4":"은혜와 진리 되신 주 다 주관하시니\n만국 백성 구주앞에 다 경배하여라 다 경배하여라\n다 경배 경배하여라"}},{"id":"s2","t":"참 반가운 신도여","no":"122장","v":["1","2"],"lyr":{"1":"참 반가운 성도여\n다 이리와서 베들레헴 성 안에 가봅시다\n저 구유에 누이신 아기를 보고\n엎드려 절하세 엎드려 절하세\n엎드려 절하세 구주 나셨네","2":"저 천사여 찬송을 높이 불러서\n이 광활한 천지에 울리어라\n주 하나님 앞에 늘 영광을 돌려\n엎드려 절하세 엎드려 절하세\n엎드려 절하세 구주 나셨네"}},{"id":"s3","t":"저 들 밖에 한밤중에","no":"123장","v":["1","2"],"lyr":{"1":"저 들 밖에 한밤중에 양틈에 자던 목자들\n한천사가 전하여 준 주나신 소식 들었네\n노엘 노엘 노엘 노엘\n이스라엘 왕이 나셨네","2":"저 동방에 별 하나가 이상한 빛을 발하여\n이땅위에 큰 영광이 나타날 징조 보이네\n노엘 노엘 노엘 노엘\n이스라엘 왕이 나셨네"}},{"id":"s4","t":"천사 찬송하기를","no":"126장","v":["1","3"],"lyr":{"1":"천사 찬송하기를 거룩하신 구주께\n영광 돌려보내세 구주 오늘 나셨네\n크고 작은 나라들 기뻐 화답하여라\n영광 받을 왕의 왕 베들레헴에 나신 주\n영광 받을 왕의 왕 베들레헴에 나신 주","3":"의로우신 예수는 평화의 왕이시고\n세상 빛이 되시며 우리 생명 되시네\n죄인들을 불러서 거듭나게 하시고\n영생하게 하시니 왕께 찬양하여라\n영생하게 하시니 왕께 찬양하여라"}},{"id":"s5","t":"고요한 밤 거룩한 밤","no":"109장","v":["1","2","3"],"note":"3절은 반주 없이","lyr":{"1":"고요한 밤 거룩한 밤 어둠에 묻힌 밤\n주의 부모 앉아서 감사기도 드릴때\n아기 잘도 잔다 아기 잘도 잔다.","2":"고요한밤 거룩한밤 영광이 둘린밤\n천군천사 나타나 기뻐노래 불렀네\n왕이 나셨도다 왕이 나셨도다","3":"고요한밤 거룩한밤 주예수 나신 밤\n그의 얼굴광채가 세상빛이 되셨네\n왕이 나셨도다 왕이 나셨도다"}},{"id":"s6","t":"We Wish You a Merry Christmas","no":"","v":["1","2"],"note":"2번 반복","lyr":{"1":"We wish you a merry Christmas,\nWe wish you a merry Christmas,\nWe wish you a merry Christmas\nAnd a happy New Year!","2":"Good tidings we bring\nTo you and your kin;\nWe wish you a merry Christmas\nAnd a happy New Year!"}},{"id":"s7","t":"그 맑고 환한 밤중에","no":"112장","v":["1","2"],"spare":true,"lyr":{"1":"그 맑고 환한 밤중에 뭇 천사 내려와\n그 손에 비파 들고서 다 찬송하기를\n평강의 왕이 오시니 다 평안하여라\n그 소란하던 세상이 다 고요하도다","2":"뭇 천사 날개 펴고서 이 땅에 내려와\n그 때에 부른 노래가 또 다시 들리니\n이 슬픔 많은 세상에 큰 위로 넘치고\n온 세상 기뻐 뛰놀며 다 찬송하도다"}},{"id":"s8","t":"오 베들레헴 작은 골","no":"120장","v":["1","2","3","4"],"spare":true,"lyr":{"1":"오 베들레헴 작은 골 너 잠들었느냐\n별들만 높이 빛나고 잠잠히 있으니\n저 놀라운 빛 지금 캄캄한 이 밤에\n온 하늘 두루 비춘줄 너 어찌 모르나","2":"온 세상 모든 사람들 잠자는 동안에\n평화의 왕이 세상에 탄생하셨도다\n저 새벽 별이 홀로 그 일을 아는 듯\n밤새껏 귀한 그 일을 말 없이 지켰네","3":"오 놀라우신 하나님 큰 선물 주시니\n주 믿는 사람 마음에 큰 은혜 받도다\n이 죄악 세상 사람 주 오심 모르나\n주 영접하는 사람들 그 맘에 오시네","4":"오 베들레헴 예수님 내 맘에 오셔서\n내 죄를 모두 사하고 늘 함께하소서\n저 천사들의 소식 나 기뻐 들으니\n오 임마누엘 예수님 내 맘에 오소서"}}]}</script>
+<script type="application/json" id="data">{"songs":[{"id":"s1","t":"기쁘다 구주 오셨네","no":"115장","v":["1","2","4"],"lyr":{"1":"기쁘다 구주 오셨네 만 백성 맞으라\n온 교회여 다 일어나 다 찬양하여라 다 찬양하여라\n다 찬양 찬양하여라","2":"구세주 탄생 했으니 다 화답하여라\n이 세상에 만물들아 다 화답하여라 다 화답하여라\n다 화답 화답하여라","4":"은혜와 진리 되신 주 다 주관하시니\n만국 백성 구주앞에 다 경배하여라 다 경배하여라\n다 경배 경배하여라"}},{"id":"s2","t":"참 반가운 신도여","no":"122장","v":["1","2"],"lyr":{"1":"참 반가운 성도여\n다 이리와서 베들레헴 성 안에 가봅시다\n저 구유에 누이신 아기를 보고\n엎드려 절하세 엎드려 절하세\n엎드려 절하세 구주 나셨네","2":"저 천사여 찬송을 높이 불러서\n이 광활한 천지에 울리어라\n주 하나님 앞에 늘 영광을 돌려\n엎드려 절하세 엎드려 절하세\n엎드려 절하세 구주 나셨네"}},{"id":"s3","t":"저 들 밖에 한밤중에","no":"123장","v":["1","2"],"lyr":{"1":"저 들 밖에 한밤중에 양틈에 자던 목자들\n한천사가 전하여 준 주나신 소식 들었네\n노엘 노엘 노엘 노엘\n이스라엘 왕이 나셨네","2":"저 동방에 별 하나가 이상한 빛을 발하여\n이땅위에 큰 영광이 나타날 징조 보이네\n노엘 노엘 노엘 노엘\n이스라엘 왕이 나셨네"}},{"id":"s4","t":"천사 찬송하기를","no":"126장","v":["1","3"],"lyr":{"1":"천사 찬송하기를 거룩하신 구주께\n영광 돌려보내세 구주 오늘 나셨네\n크고 작은 나라들 기뻐 화답하여라\n영광 받을 왕의 왕 베들레헴에 나신 주\n영광 받을 왕의 왕 베들레헴에 나신 주","3":"의로우신 예수는 평화의 왕이시고\n세상 빛이 되시며 우리 생명 되시네\n죄인들을 불러서 거듭나게 하시고\n영생하게 하시니 왕께 찬양하여라\n영생하게 하시니 왕께 찬양하여라"}},{"id":"s5","t":"고요한 밤 거룩한 밤","no":"109장","v":["1","2","3"],"note":"3절은 반주 없이","lyr":{"1":"고요한 밤 거룩한 밤 어둠에 묻힌 밤\n주의 부모 앉아서 감사기도 드릴때\n아기 잘도 잔다 아기 잘도 잔다","2":"고요한밤 거룩한밤 영광이 둘린밤\n천군천사 나타나 기뻐노래 불렀네\n왕이 나셨도다 왕이 나셨도다","3":"고요한밤 거룩한밤 주예수 나신 밤\n그의 얼굴광채가 세상빛이 되셨네\n왕이 나셨도다 왕이 나셨도다"}},{"id":"s6","t":"We Wish You a Merry Christmas","no":"","v":["1","2"],"note":"2번 반복","lyr":{"1":"We wish you a merry Christmas,\nWe wish you a merry Christmas,\nWe wish you a merry Christmas\nAnd a happy New Year!","2":"Good tidings we bring\nTo you and your kin;\nWe wish you a merry Christmas\nAnd a happy New Year!"}},{"id":"s7","t":"그 맑고 환한 밤중에","no":"112장","v":["1","2"],"spare":true,"lyr":{"1":"그 맑고 환한 밤중에 뭇 천사 내려와\n그 손에 비파 들고서 다 찬송하기를\n평강의 왕이 오시니 다 평안하여라\n그 소란하던 세상이 다 고요하도다","2":"뭇 천사 날개 펴고서 이 땅에 내려와\n그 때에 부른 노래가 또 다시 들리니\n이 슬픔 많은 세상에 큰 위로 넘치고\n온 세상 기뻐 뛰놀며 다 찬송하도다"}},{"id":"s8","t":"오 베들레헴 작은 골","no":"120장","v":["1","2","3","4"],"spare":true,"lyr":{"1":"오 베들레헴 작은 골 너 잠들었느냐\n별들만 높이 빛나고 잠잠히 있으니\n저 놀라운 빛 지금 캄캄한 이 밤에\n온 하늘 두루 비춘줄 너 어찌 모르나","2":"온 세상 모든 사람들 잠자는 동안에\n평화의 왕이 세상에 탄생하셨도다\n저 새벽 별이 홀로 그 일을 아는 듯\n밤새껏 귀한 그 일을 말 없이 지켰네","3":"오 놀라우신 하나님 큰 선물 주시니\n주 믿는 사람 마음에 큰 은혜 받도다\n이 죄악 세상 사람 주 오심 모르나\n주 영접하는 사람들 그 맘에 오시네","4":"오 베들레헴 예수님 내 맘에 오셔서\n내 죄를 모두 사하고 늘 함께하소서\n저 천사들의 소식 나 기뻐 들으니\n오 임마누엘 예수님 내 맘에 오소서"}}]}</script>
 <script id="app">
 {
 const $=i=>document.getElementById(i);
+if(!window.claude&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 const TOP=$('top').outerHTML;
 let data=JSON.parse($('data').textContent);
 let openId=null,editing=false,draft=null;
@@ -123,7 +127,7 @@ if(!window.claude)$('edit').hidden=true;
 
 function build(d){
   const json=JSON.stringify(d).replace(/</g,'\\u003c');
-  const head=document.head.querySelectorAll('meta[charset],meta[name=viewport],title,meta[name="claude:search"],link[rel=stylesheet]');
+  const head=document.head.querySelectorAll('meta[charset],meta[name=viewport],title,meta[name="claude:search"],link[rel=stylesheet],link[rel=manifest],meta[name=theme-color],link[rel=apple-touch-icon]');
   return '<!DOCTYPE html>\n<html lang="ko">\n<head>\n'+[...head].map(n=>n.outerHTML).join('\n')+'\n<style id="css">'+$('css').textContent+'</style>\n</head>\n<body>\n'+TOP+'\n<main id="list"></main>\n<div id="ed" hidden></div>\n<footer><button id="edit">가사 입력 (관리자)</button></footer>\n<script type="application/json" id="data">'+json+'<\/script>\n<script id="app">'+$('app').textContent+'<\/script>\n</body>\n</html>';
 }
 async function save(){
